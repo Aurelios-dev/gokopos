@@ -1,0 +1,481 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ========================================
+   GOKOPOS - Modern Dashboard Styles
+   ======================================== */
+
+:root {
+  --color-primary: #3b82f6;
+  --color-success: #10b981;
+  --color-danger: #ef4444;
+  --color-warning: #f59e0b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base body styles */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Dark mode body - using html.dark for Tailwind compatibility */
+html.dark {
+  color-scheme: dark;
+}
+
+html.dark body {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+/* ========================================
+   SCROLLBAR STYLES
+   ======================================== */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #475569;
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+/* ========================================
+   ANIMATIONS
+   ======================================== */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animate-slideIn {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* ========================================
+   STATUS BADGES - Light & Dark Mode
+   ======================================== */
+.status-pending {
+  background-color: #fef3c7;
+  color: #92400e;
+  border-color: #fcd34d;
+}
+
+html.dark .status-pending {
+  background-color: rgba(251, 191, 36, 0.15);
+  color: #fcd34d;
+  border-color: rgba(251, 191, 36, 0.3);
+}
+
+.status-preparing {
+  background-color: #dbeafe;
+  color: #1e40af;
+  border-color: #93c5fd;
+}
+
+html.dark .status-preparing {
+  background-color: rgba(59, 130, 246, 0.15);
+  color: #93c5fd;
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+.status-ready {
+  background-color: #dcfce7;
+  color: #166534;
+  border-color: #86efac;
+}
+
+html.dark .status-ready {
+  background-color: rgba(34, 197, 94, 0.15);
+  color: #86efac;
+  border-color: rgba(34, 197, 94, 0.3);
+}
+
+.status-delivered {
+  background-color: #f1f5f9;
+  color: #475569;
+  border-color: #cbd5e1;
+}
+
+html.dark .status-delivered {
+  background-color: rgba(100, 116, 139, 0.15);
+  color: #94a3b8;
+  border-color: rgba(100, 116, 139, 0.3);
+}
+
+.status-cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border-color: #fca5a5;
+}
+
+html.dark .status-cancelled {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+/* ========================================
+   PLATFORM BADGES - Light & Dark Mode
+   ======================================== */
+.platform-yemeksepeti {
+  background-color: #ffedd5;
+  color: #c2410c;
+  border-color: #fdba74;
+}
+
+html.dark .platform-yemeksepeti {
+  background-color: rgba(249, 115, 22, 0.15);
+  color: #fdba74;
+  border-color: rgba(249, 115, 22, 0.3);
+}
+
+.platform-getir {
+  background-color: #f3e8ff;
+  color: #7e22ce;
+  border-color: #d8b4fe;
+}
+
+html.dark .platform-getir {
+  background-color: rgba(168, 85, 247, 0.15);
+  color: #d8b4fe;
+  border-color: rgba(168, 85, 247, 0.3);
+}
+
+.platform-trendyol {
+  background-color: #e0e7ff;
+  color: #4338ca;
+  border-color: #a5b4fc;
+}
+
+html.dark .platform-trendyol {
+  background-color: rgba(99, 102, 241, 0.15);
+  color: #a5b4fc;
+  border-color: rgba(99, 102, 241, 0.3);
+}
+
+/* ========================================
+   BUTTON STYLES
+   ======================================== */
+.btn-primary {
+  @apply bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-lg transition-all duration-200 shadow-sm hover:shadow;
+}
+
+.btn-secondary {
+  @apply font-medium py-2 px-4 rounded-lg transition-all duration-200;
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+.btn-secondary:hover {
+  background-color: #e2e8f0;
+}
+
+html.dark .btn-secondary {
+  background-color: #334155;
+  color: #e2e8f0;
+}
+
+html.dark .btn-secondary:hover {
+  background-color: #475569;
+}
+
+.btn-success {
+  @apply bg-emerald-600 hover:bg-emerald-700 text-white font-medium py-2 px-4 rounded-lg transition-all duration-200;
+}
+
+.btn-danger {
+  @apply bg-red-600 hover:bg-red-700 text-white font-medium py-2 px-4 rounded-lg transition-all duration-200;
+}
+
+.btn-warning {
+  @apply bg-amber-500 hover:bg-amber-600 text-white font-medium py-2 px-4 rounded-lg transition-all duration-200;
+}
+
+/* ========================================
+   FORM STYLES
+   ======================================== */
+.form-input {
+  @apply w-full px-3 py-2.5 rounded-lg transition-all duration-200;
+  @apply focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-0;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  color: #0f172a;
+}
+
+.form-input::placeholder {
+  color: #94a3b8;
+}
+
+html.dark .form-input {
+  background-color: #1e293b;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+html.dark .form-input::placeholder {
+  color: #64748b;
+}
+
+.form-label {
+  @apply block text-sm font-medium mb-1.5;
+  color: #475569;
+}
+
+html.dark .form-label {
+  color: #cbd5e1;
+}
+
+/* ========================================
+   CARD STYLES
+   ======================================== */
+.card {
+  @apply rounded-xl transition-all duration-200;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+html.dark .card {
+  background-color: #1e293b;
+  border-color: #334155;
+}
+
+.card-hover:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+html.dark .card-hover:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Order cards */
+.order-card {
+  @apply rounded-xl p-4 transition-all duration-200;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+html.dark .order-card {
+  background-color: #1e293b;
+  border-color: #334155;
+}
+
+.order-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+html.dark .order-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.order-card-new {
+  border-left: 4px solid #3b82f6;
+  animation: pulse 2s infinite;
+}
+
+.order-card-ready {
+  border-left: 4px solid #10b981;
+}
+
+.order-card-late {
+  border-left: 4px solid #ef4444;
+}
+
+/* Stats cards */
+.stats-card {
+  @apply rounded-xl p-5;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+html.dark .stats-card {
+  background-color: #1e293b;
+  border-color: #334155;
+}
+
+/* ========================================
+   TABLE STYLES
+   ======================================== */
+.table-container {
+  @apply overflow-x-auto rounded-xl;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+html.dark .table-container {
+  background-color: #1e293b;
+  border-color: #334155;
+}
+
+.table {
+  @apply min-w-full;
+}
+
+.table-header {
+  background-color: #f8fafc;
+}
+
+html.dark .table-header {
+  background-color: #0f172a;
+}
+
+.table-header-cell {
+  @apply px-4 py-3 text-left text-xs font-semibold uppercase tracking-wider;
+  color: #64748b;
+}
+
+html.dark .table-header-cell {
+  color: #94a3b8;
+}
+
+.table-row {
+  @apply transition-colors duration-150;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+html.dark .table-row {
+  border-bottom-color: #334155;
+}
+
+.table-row:hover {
+  background-color: #f8fafc;
+}
+
+html.dark .table-row:hover {
+  background-color: rgba(51, 65, 85, 0.5);
+}
+
+.table-cell {
+  @apply px-4 py-3 text-sm;
+  color: #0f172a;
+}
+
+html.dark .table-cell {
+  color: #e2e8f0;
+}
+
+/* ========================================
+   MODAL STYLES
+   ======================================== */
+.modal-overlay {
+  @apply fixed inset-0 flex items-center justify-center z-50;
+  background-color: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+.modal-content {
+  @apply rounded-2xl p-6 max-w-md w-full mx-4 max-h-[90vh] overflow-y-auto;
+  background-color: #ffffff;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+html.dark .modal-content {
+  background-color: #1e293b;
+}
+
+/* ========================================
+   TOAST NOTIFICATIONS
+   ======================================== */
+.toast-success {
+  background-color: #10b981 !important;
+  color: #ffffff !important;
+}
+
+.toast-error {
+  background-color: #ef4444 !important;
+  color: #ffffff !important;
+}
+
+.toast-warning {
+  background-color: #f59e0b !important;
+  color: #ffffff !important;
+}
+
+/* ========================================
+   UTILITY CLASSES
+   ======================================== */
+.dashboard-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4;
+}
+
+/* ========================================
+   RESPONSIVE ADJUSTMENTS
+   ======================================== */
+@media (max-width: 640px) {
+  .dashboard-grid {
+    @apply grid-cols-1;
+  }
+  
+  .table-header-cell,
+  .table-cell {
+    @apply px-3 py-2;
+  }
+}
+
+/* ========================================
+   PRINT STYLES
+   ======================================== */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .print-only {
+    display: block !important;
+  }
+  
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+}

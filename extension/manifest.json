@@ -1,0 +1,52 @@
+{
+  "manifest_version": 3,
+  "name": "Gokopos - Sipariş Otomasyon",
+  "version": "1.0.0",
+  "description": "YemekSepeti, Getir ve Trendyol siparişlerini otomatik olarak yönetin",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "tabs",
+    "scripting",
+    "background"
+  ],
+  "host_permissions": [
+    "https://www.yemeksepeti.com/*",
+    "https://getir.com/*",
+    "https://www.trendyol.com/*",
+    "http://localhost/*",
+    "http://37.148.214.147/*",
+    "https://37.148.214.147/*",
+    "https://*.gokopos.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.yemeksepeti.com/*"],
+      "js": ["content-yemeksepeti.js"],
+      "run_at": "document_end"
+    },
+    {
+      "matches": ["https://getir.com/*"],
+      "js": ["content-getir.js"],
+      "run_at": "document_end"
+    },
+    {
+      "matches": ["https://www.trendyol.com/*"],
+      "js": ["content-trendyol.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Gokopos"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["*.png", "*.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mError initializing printer: thermalPrinter is not a constructor\u001b[39m","stack":"TypeError: thermalPrinter is not a constructor\n    at PrinterService.initializePrinter (T:\\gokopos\\backend\\services\\printerService.js:17:22)\n    at new PrinterService (T:\\gokopos\\backend\\services\\printerService.js:12:10)\n    at Object.<anonymous> (T:\\gokopos\\backend\\services\\printerService.js:261:18)\n    at Module._compile (node:internal/modules/cjs/loader:1803:14)\n    at Object..js (node:internal/modules/cjs/loader:1934:10)\n    at Module.load (node:internal/modules/cjs/loader:1524:32)\n    at Module._load (node:internal/modules/cjs/loader:1326:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)\n    at Module.require (node:internal/modules/cjs/loader:1547:12)","timestamp":"2026-02-01 17:14:33:1433"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mServer running on port 5000\u001b[39m","timestamp":"2026-02-01 17:14:33:1433"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mEnvironment: development\u001b[39m","timestamp":"2026-02-01 17:14:33:1433"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mConnected to MongoDB\u001b[39m","timestamp":"2026-02-01 17:14:35:1435"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: RwdYLRXh6mvgTHAvAAAC\u001b[39m","timestamp":"2026-02-01 17:29:05:295"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient RwdYLRXh6mvgTHAvAAAC joined dashboard room\u001b[39m","timestamp":"2026-02-01 17:29:05:295"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: RwdYLRXh6mvgTHAvAAAC\u001b[39m","timestamp":"2026-02-01 17:29:06:296"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: GYzukjyp2kUqiiP9AAAF\u001b[39m","timestamp":"2026-02-01 17:29:14:2914"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient GYzukjyp2kUqiiP9AAAF joined dashboard room\u001b[39m","timestamp":"2026-02-01 17:29:14:2914"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: GYzukjyp2kUqiiP9AAAF\u001b[39m","timestamp":"2026-02-01 17:29:16:2916"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: PHBaMM48c7Cw0MAvAAAI\u001b[39m","timestamp":"2026-02-01 17:36:46:3646"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient PHBaMM48c7Cw0MAvAAAI joined dashboard room\u001b[39m","timestamp":"2026-02-01 17:36:46:3646"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: PHBaMM48c7Cw0MAvAAAI\u001b[39m","timestamp":"2026-02-01 18:08:36:836"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: 5MUigkiT-EZi1qPwAAAL\u001b[39m","timestamp":"2026-02-01 18:09:12:912"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient 5MUigkiT-EZi1qPwAAAL joined dashboard room\u001b[39m","timestamp":"2026-02-01 18:09:12:912"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: 5MUigkiT-EZi1qPwAAAL\u001b[39m","timestamp":"2026-02-01 18:10:09:109"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: VuNG_neXKIAXoklXAAAO\u001b[39m","timestamp":"2026-02-01 18:10:46:1046"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient VuNG_neXKIAXoklXAAAO joined dashboard room\u001b[39m","timestamp":"2026-02-01 18:10:46:1046"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: VuNG_neXKIAXoklXAAAO\u001b[39m","timestamp":"2026-02-01 18:18:20:1820"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: tNebD0qGmGDWDWmkAAAR\u001b[39m","timestamp":"2026-02-01 18:18:21:1821"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient tNebD0qGmGDWDWmkAAAR joined dashboard room\u001b[39m","timestamp":"2026-02-01 18:18:21:1821"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: tNebD0qGmGDWDWmkAAAR\u001b[39m","timestamp":"2026-02-01 18:18:31:1831"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: 3s95u4ejFeR1A_MfAAAU\u001b[39m","timestamp":"2026-02-01 18:19:44:1944"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient 3s95u4ejFeR1A_MfAAAU joined dashboard room\u001b[39m","timestamp":"2026-02-01 18:19:44:1944"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: 3s95u4ejFeR1A_MfAAAU\u001b[39m","timestamp":"2026-02-01 18:20:28:2028"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: NNFXF-e5qcs7LhhgAAAX\u001b[39m","timestamp":"2026-02-01 18:20:28:2028"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient NNFXF-e5qcs7LhhgAAAX joined dashboard room\u001b[39m","timestamp":"2026-02-01 18:20:28:2028"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: NNFXF-e5qcs7LhhgAAAX\u001b[39m","timestamp":"2026-02-01 18:24:37:2437"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: rdE124tALBTxiJ6GAAAa\u001b[39m","timestamp":"2026-02-01 18:24:37:2437"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient rdE124tALBTxiJ6GAAAa joined dashboard room\u001b[39m","timestamp":"2026-02-01 18:24:37:2437"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: rdE124tALBTxiJ6GAAAa\u001b[39m","timestamp":"2026-02-01 18:28:59:2859"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: I3FIgHbk8-wREx5SAAAd\u001b[39m","timestamp":"2026-02-01 18:29:00:290"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient I3FIgHbk8-wREx5SAAAd joined dashboard room\u001b[39m","timestamp":"2026-02-01 18:29:00:290"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: I3FIgHbk8-wREx5SAAAd\u001b[39m","timestamp":"2026-02-01 18:29:35:2935"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: 0gk0rLkOCvEeC4KBAAAg\u001b[39m","timestamp":"2026-02-01 18:30:06:306"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient 0gk0rLkOCvEeC4KBAAAg joined dashboard room\u001b[39m","timestamp":"2026-02-01 18:30:06:306"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: 0gk0rLkOCvEeC4KBAAAg\u001b[39m","timestamp":"2026-02-01 18:30:43:3043"}
+{"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mError initializing printer: thermalPrinter is not a constructor\u001b[39m","stack":"TypeError: thermalPrinter is not a constructor\n    at PrinterService.initializePrinter (T:\\gokopos\\backend\\services\\printerService.js:17:22)\n    at new PrinterService (T:\\gokopos\\backend\\services\\printerService.js:12:10)\n    at Object.<anonymous> (T:\\gokopos\\backend\\services\\printerService.js:261:18)\n    at Module._compile (node:internal/modules/cjs/loader:1803:14)\n    at Object..js (node:internal/modules/cjs/loader:1934:10)\n    at Module.load (node:internal/modules/cjs/loader:1524:32)\n    at Module._load (node:internal/modules/cjs/loader:1326:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)\n    at Module.require (node:internal/modules/cjs/loader:1547:12)","timestamp":"2026-02-01 18:32:35:3235"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mServer running on port 5000\u001b[39m","timestamp":"2026-02-01 18:32:35:3235"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mEnvironment: development\u001b[39m","timestamp":"2026-02-01 18:32:35:3235"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mConnected to MongoDB\u001b[39m","timestamp":"2026-02-01 18:32:37:3237"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: GKWReP7pjx9mRnG-AAAB\u001b[39m","timestamp":"2026-02-01 18:32:47:3247"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient GKWReP7pjx9mRnG-AAAB joined dashboard room\u001b[39m","timestamp":"2026-02-01 18:32:47:3247"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: GKWReP7pjx9mRnG-AAAB\u001b[39m","timestamp":"2026-02-01 18:33:02:332"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: GnSccoDLkfCCimujAAAE\u001b[39m","timestamp":"2026-02-01 18:34:42:3442"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient GnSccoDLkfCCimujAAAE joined dashboard room\u001b[39m","timestamp":"2026-02-01 18:34:42:3442"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: GnSccoDLkfCCimujAAAE\u001b[39m","timestamp":"2026-02-01 18:42:41:4241"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: c1RVc7iuFTQwDmh4AAAH\u001b[39m","timestamp":"2026-02-01 18:42:41:4241"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient c1RVc7iuFTQwDmh4AAAH joined dashboard room\u001b[39m","timestamp":"2026-02-01 18:42:41:4241"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: c1RVc7iuFTQwDmh4AAAH\u001b[39m","timestamp":"2026-02-01 18:56:54:5654"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: n7LE2Uij3HbvpfN8AAAK\u001b[39m","timestamp":"2026-02-01 18:56:54:5654"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient n7LE2Uij3HbvpfN8AAAK joined dashboard room\u001b[39m","timestamp":"2026-02-01 18:56:54:5654"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: n7LE2Uij3HbvpfN8AAAK\u001b[39m","timestamp":"2026-02-01 19:01:52:152"}
+{"level":"\u001b[31merror\u001b[39m","message":"\u001b[31mError initializing printer: thermalPrinter is not a constructor\u001b[39m","stack":"TypeError: thermalPrinter is not a constructor\n    at PrinterService.initializePrinter (T:\\gokopos\\backend\\services\\printerService.js:17:22)\n    at new PrinterService (T:\\gokopos\\backend\\services\\printerService.js:12:10)\n    at Object.<anonymous> (T:\\gokopos\\backend\\services\\printerService.js:261:18)\n    at Module._compile (node:internal/modules/cjs/loader:1803:14)\n    at Object..js (node:internal/modules/cjs/loader:1934:10)\n    at Module.load (node:internal/modules/cjs/loader:1524:32)\n    at Module._load (node:internal/modules/cjs/loader:1326:12)\n    at TracingChannel.traceSync (node:diagnostics_channel:328:14)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:245:24)\n    at Module.require (node:internal/modules/cjs/loader:1547:12)","timestamp":"2026-02-02 17:59:32:5932"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mServer running on port 5000\u001b[39m","timestamp":"2026-02-02 17:59:32:5932"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mEnvironment: development\u001b[39m","timestamp":"2026-02-02 17:59:32:5932"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mConnected to MongoDB\u001b[39m","timestamp":"2026-02-02 17:59:34:5934"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: THswoi0LUb49nH8pAAAC\u001b[39m","timestamp":"2026-02-02 18:00:47:047"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient THswoi0LUb49nH8pAAAC joined dashboard room\u001b[39m","timestamp":"2026-02-02 18:00:47:047"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: THswoi0LUb49nH8pAAAC\u001b[39m","timestamp":"2026-02-02 18:08:42:842"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: l7BdtIV7RtsL9h08AAAF\u001b[39m","timestamp":"2026-02-02 18:08:43:843"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient l7BdtIV7RtsL9h08AAAF joined dashboard room\u001b[39m","timestamp":"2026-02-02 18:08:43:843"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: l7BdtIV7RtsL9h08AAAF\u001b[39m","timestamp":"2026-02-02 18:08:47:847"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: PgQGM7N2ohchEG5YAAAI\u001b[39m","timestamp":"2026-02-02 18:09:52:952"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient PgQGM7N2ohchEG5YAAAI joined dashboard room\u001b[39m","timestamp":"2026-02-02 18:09:52:952"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: PgQGM7N2ohchEG5YAAAI\u001b[39m","timestamp":"2026-02-02 18:17:29:1729"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: spGrlAGKSjZ5ykfaAAAL\u001b[39m","timestamp":"2026-02-02 18:17:30:1730"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient spGrlAGKSjZ5ykfaAAAL joined dashboard room\u001b[39m","timestamp":"2026-02-02 18:17:30:1730"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: spGrlAGKSjZ5ykfaAAAL\u001b[39m","timestamp":"2026-02-02 18:53:56:5356"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: PU-EQ2p_BqhkI3nAAAAO\u001b[39m","timestamp":"2026-02-02 18:53:57:5357"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient PU-EQ2p_BqhkI3nAAAAO joined dashboard room\u001b[39m","timestamp":"2026-02-02 18:53:57:5357"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: PU-EQ2p_BqhkI3nAAAAO\u001b[39m","timestamp":"2026-02-02 18:54:41:5441"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: dIjeErgQdKDMlI9zAAAR\u001b[39m","timestamp":"2026-02-02 18:54:42:5442"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient dIjeErgQdKDMlI9zAAAR joined dashboard room\u001b[39m","timestamp":"2026-02-02 18:54:42:5442"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: dIjeErgQdKDMlI9zAAAR\u001b[39m","timestamp":"2026-02-02 19:14:42:1442"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: NoqFKSpEMH8BFXHAAAAU\u001b[39m","timestamp":"2026-02-02 19:14:42:1442"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient NoqFKSpEMH8BFXHAAAAU joined dashboard room\u001b[39m","timestamp":"2026-02-02 19:14:42:1442"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: NoqFKSpEMH8BFXHAAAAU\u001b[39m","timestamp":"2026-02-02 19:28:58:2858"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: jGnRoH5sXCLScGecAAAX\u001b[39m","timestamp":"2026-02-02 19:49:35:4935"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient jGnRoH5sXCLScGecAAAX joined dashboard room\u001b[39m","timestamp":"2026-02-02 19:49:35:4935"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient disconnected: jGnRoH5sXCLScGecAAAX\u001b[39m","timestamp":"2026-02-02 20:00:42:042"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient connected: atO2cSMcOuHMDNiqAAAa\u001b[39m","timestamp":"2026-02-02 20:00:43:043"}
+{"level":"\u001b[32minfo\u001b[39m","message":"\u001b[32mClient atO2cSMcOuHMDNiqAAAa joined dashboard room\u001b[39m","timestamp":"2026-02-02 20:00:44:044"}
